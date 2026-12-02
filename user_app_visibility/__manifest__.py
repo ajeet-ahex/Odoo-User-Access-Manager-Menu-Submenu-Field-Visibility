@@ -1,5 +1,5 @@
 {
-    'name': 'User App Visibility',
+    'name': 'Odoo User Access Manager – Menu, Submenu & Field Visibility',
     'version': '19.0.1.0.0',
     'summary': 'Control application, menu, and field visibility per user',
     'description': """
