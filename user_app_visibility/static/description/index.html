@@ -1,0 +1,1285 @@
+<section class="oe_container" style="margin-bottom:24px;padding:0;font-family:sans-serif;">
+  <div
+    style="background-color:#4B2E43;background-image:linear-gradient(135deg,#4B2E43 0%,#714B67 45%,#017E84 100%);padding:40px 30px 34px;border-radius:14px;color:#ffffff !important;text-align:center !important">
+    <div class="oe_row oe_spaced" style="max-width:900px;margin:0 auto">
+      <h2 class="oe_slogan"
+        style="color:#ffffff !important;font-weight:800 !important;font-size:34px !important;margin:0 0 16px;line-height:1.2 !important">
+        User-Specific Menu, Submenu &amp; Field Visibility</h2>
+      <p
+        style="text-align:center;color:#f0b94e !important;font-size:17px !important;font-weight:700 !important;letter-spacing:0.06em;text-transform:uppercase;margin:0 0 28px 0">
+        User wise menu, submenu &amp; field access control for Odoo</p>
+      <p
+        style="color:#ffffff !important;font-size:16px !important;font-weight:500 !important;margin:0 auto 22px;max-width:900px;line-height:1.7 !important">
+        Built on top of Odoo's existing user access framework, the User-Specific Menu, Submenu &amp; Field Visibility
+        App extends every user profile with a granular visibility layer. Hide menus for specific users, hide submenus
+        while the parent menu stays accessible, and hide fields across different models. Each setting is configured
+        independently per user, without modifying standard Odoo security groups, so every user gets a clean,
+        role-focused interface without leaving Odoo.</p>
+      <div style="width:100%;max-width:900px;margin:0 auto 28px;padding:0 10px;box-sizing:border-box;">
+        <div
+          style="background-color:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.18);border-radius:10px;padding:16px 22px;font-style:italic !important;font-size:18px !important;color:#ffffff !important;text-align:center !important;">
+          Every menu controlled. Every field filtered. Every user gets their own view.</div>
+      </div>
+      <table
+        style="width:100%;margin:0 auto;max-width:900px;border:none;border-collapse:separate;border-spacing:10px 0;">
+        <tr>
+          <td
+            style="width:33.33%;background-color:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);border-radius:10px;padding:14px 8px;text-align:center;vertical-align:top;">
+            <div
+              style="font-size:22px !important;font-weight:900 !important;color:#f0b94e !important;margin-bottom:2px;">
+              <strong>3-level</strong></div>
+            <div style="font-size:15px !important;color:#FFFFFF !important;">Menu, submenu &amp; field visibility
+              control in one app</div>
+          </td>
+          <td
+            style="width:33.33%;background-color:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);border-radius:10px;padding:14px 8px;text-align:center;vertical-align:top;">
+            <div
+              style="font-size:22px !important;font-weight:900 !important;color:#f0b94e !important;margin-bottom:2px;">
+              <strong>Per-user</strong></div>
+            <div style="font-size:15px !important;color:#FFFFFF !important;">Visibility configured independently for
+              each user</div>
+          </td>
+          <td
+            style="width:33.33%;background-color:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.16);border-radius:10px;padding:14px 8px;text-align:center;vertical-align:top;">
+            <div
+              style="font-size:22px !important;font-weight:900 !important;color:#f0b94e !important;margin-bottom:2px;">
+              <strong>0 group changes</strong></div>
+            <div style="font-size:15px !important;color:#FFFFFF !important;">Standard Odoo security groups stay
+              untouched</div>
+          </td>
+        </tr>
+      </table>
+      <div
+        style="background-color:#ffffff;border:1px solid #e9e7e4;border-radius:12px;padding:15px;box-shadow:0 4px 12px rgba(0,0,0,0.05);margin-top:25px">
+        <div style="background-color:#2f2f2d;border-radius:8px;overflow:hidden">
+          <div class="media_iframe_video"
+            data-oe-expression="//www.youtube.com/embed/S5v8-6n4Xtw?rel=0&amp;autoplay=0">
+            <div class="css_editable_mode_display"></div>
+            <div class="media_iframe_video_size"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:30px;font-family:sans-serif;">
+  <div
+    style="background-color:#ffffff;border:1px solid #E9E7E4;border-radius:14px;padding:34px 28px;box-shadow:0 2px 10px rgba(0,0,0,0.04)">
+    <div class="oe_row oe_spaced" style="max-width:900px;margin:0 auto">
+      <table style="width:100%;border:none;border-collapse:collapse;table-layout:fixed;margin:0 0 18px;">
+        <tr>
+          <td style="width:50px;vertical-align:middle;padding:0;"><span
+              style="display:inline-block;vertical-align:middle;background-color:#F3E9F0;color:#714B67 !important;width:38px;height:38px;border-radius:10px;text-align:center;line-height:38px;margin-right:12px;font-size:20px !important;"><i
+                class="fa fa-lock"></i></span></td>
+          <td style="vertical-align:middle;padding:0;">
+            <h2 style="color:#714B67 !important;font-weight:700 !important;font-size:24px !important;margin:0;">Take
+              Odoo Further &mdash; Show Every User Only the Menus, Submenus &amp; Fields They Need</h2>
+          </td>
+        </tr>
+      </table>
+      <p
+        style="font-size:16px !important;color:#111827 !important;line-height:1.7 !important;margin-bottom:14px;text-align:left !important;">
+        Odoo's standard access rights are excellent at deciding what a user can read, create, edit, or delete.
+        Real-world teams, though, rarely fit one neat security group: a sales executive has no use for the Accounting
+        menus, a new joiner gets lost in apps they will never open, and a purchase officer may not need to see certain
+        fields on a form. Admins usually end up building extra groups for every small case, or leaving everyone with the
+        same crowded screen.</p>
+      <table style="width:100%;border:none;border-collapse:collapse;margin-bottom:18px;">
+        <tr>
+          <td style="width:4px;background-color:#017E84;padding:0;"></td>
+          <td
+            style="background-color:#E3F5F4;padding:18px 20px;font-size:16px !important;color:#111827 !important;line-height:1.7 !important;border-radius:0 8px 8px 0;">
+            <strong style="color:#017E84 !important;font-weight:700 !important">User-Specific Menu, Submenu &amp; Field
+              Visibility App builds on that and extends your Odoo user access control with per-user interface
+              control.</strong> It lets you show or hide menus for individual users, hide specific submenus while the
+            parent menu stays accessible, and hide a field for a specific user, one person at a time. Fields can be
+            hidden across different Odoo models, so different users get different form-view experiences. Each user is
+            configured independently, which gives you user wise menu access and field visibility by user, without
+            modifying standard Odoo security groups. The question &ldquo;how do I hide this only for one user in
+            Odoo?&rdquo; is answered from a single place, so every user gets an interface that matches their role.</td>
+        </tr>
+      </table>
+      <table style="width:100%;border:none;border-collapse:collapse;margin-bottom:0px;">
+        <tr>
+          <td style="width:4px;background-color:#714B67;padding:0;"></td>
+          <td
+            style="background-color:#F3E9F0;padding:18px 20px;font-size:16px !important;color:#111827 !important;line-height:1.7 !important;border-radius:0 8px 8px 0;">
+            <strong style="color:#4B2E43 !important;font-weight:700 !important">Quick summary:</strong> If you've ever
+            searched for <i style="color:#714B67 !important;">&ldquo;how to hide a menu for a specific user in
+              Odoo&rdquo;</i>, <i style="color:#714B67 !important;">&ldquo;how to hide a submenu in Odoo&rdquo;</i>, or
+            <i style="color:#714B67 !important;">&ldquo;how to hide a field from one user without creating a new
+              group&rdquo;</i>, this module puts the answer in one place, configured per user, so each person sees a
+            cleaner, role-focused Odoo.</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:30px;font-family:sans-serif;">
+  <div
+    style="background-color:#E3F5F4;border:1px solid #CDEBE9;border-radius:14px;padding:20px 24px;max-width:900px;margin:0 auto">
+    <table style="width:100%;border:none;border-collapse:collapse">
+      <tr>
+        <td style="width:48px;vertical-align:middle">
+          <div
+            style="width:34px;height:34px;border-radius:9px;background-color:#F3E9F0;text-align:center !important;line-height:34px !important;font-size:16px !important;color:#714B67 !important;display:inline-block;">
+            <i class="fa fa-play"></i></div>
+        </td>
+        <td style="vertical-align:middle;padding-right:15px">
+          <h3
+            style="margin:0 0 4px 0;color:#017E84 !important;font-size:16px !important;line-height:1.6 !important;font-weight:700 !important;">
+            Want to know more about User-Specific Menu, Submenu &amp; Field Visibility App before you decide?</h3>
+          <p style="margin:0;color:#111827 !important;font-size:16px !important">Watch the quick demo video.</p>
+        </td>
+        <td style="vertical-align:middle;text-align:right !important;width:140px"><a href="https://youtu.be/S5v8-6n4Xtw" target="_blank"
+            style="background-color:#4B2E43;color:#ffffff !important;padding:11px 20px;border-radius:9px;font-weight:700 !important;text-decoration:none !important;display:inline-block;font-size:16px !important;white-space:nowrap">Watch
+            Demo <i class="fa fa-play" style="margin-left:6px;font-size:12px !important"></i></a></td>
+      </tr>
+    </table>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:30px;font-family:sans-serif;">
+  <div
+    style="background-color:#ffffff;border:1px solid #E9E7E4;border-radius:14px;padding:34px 28px;box-shadow:0 2px 10px rgba(0,0,0,0.04)">
+    <div class="oe_row oe_spaced" style="max-width:900px;margin:0 auto">
+      <table style="width:100%;border:none;border-collapse:collapse;table-layout:fixed;margin:0 0 18px;">
+        <tr>
+          <td style="width:50px;vertical-align:middle;padding:0;"><span
+              style="display:inline-block;vertical-align:middle;background-color:#F3E9F0;color:#714B67 !important;width:38px;height:38px;border-radius:10px;text-align:center;line-height:38px;margin-right:12px;font-size:20px !important;"><i
+                class="fa fa-star"></i></span></td>
+          <td style="vertical-align:middle;padding:0;">
+            <h2 style="color:#714B67 !important;font-weight:700 !important;font-size:24px !important;margin:0;">Key
+              Features</h2>
+          </td>
+        </tr>
+      </table>
+      <div class="row" style="margin:0 -8px;">
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:10px;padding:16px;height:100%;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:32px;vertical-align:top;padding-right:12px;">
+                  <div
+                    style="width:22px;height:22px;border-radius:50%;background-color:#00A09D;color:#ffffff !important;display:inline-block;text-align:center;line-height:22px;font-size:12px !important;">
+                    <i class="fa fa-check"></i></div>
+                </td>
+                <td style="vertical-align:top;">
+                  <h4
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    User-Specific Menu Visibility</h4>
+                  <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">
+                    Show or hide menus for individual users in Odoo. Users no longer see menus that are irrelevant to
+                    their role, so everyone lands on a cleaner, more focused screen.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:10px;padding:16px;height:100%;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:32px;vertical-align:top;padding-right:12px;">
+                  <div
+                    style="width:22px;height:22px;border-radius:50%;background-color:#00A09D;color:#ffffff !important;display:inline-block;text-align:center;line-height:22px;font-size:12px !important;">
+                    <i class="fa fa-check"></i></div>
+                </td>
+                <td style="vertical-align:top;">
+                  <h4
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    User-Specific Submenu Visibility</h4>
+                  <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">
+                    Hide specific submenu items while the parent menu stays accessible. Different users can have
+                    different submenus, which gives you fine control over navigation.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:10px;padding:16px;height:100%;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:32px;vertical-align:top;padding-right:12px;">
+                  <div
+                    style="width:22px;height:22px;border-radius:50%;background-color:#00A09D;color:#ffffff !important;display:inline-block;text-align:center;line-height:22px;font-size:12px !important;">
+                    <i class="fa fa-check"></i></div>
+                </td>
+                <td style="vertical-align:top;">
+                  <h4
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    User-Specific Field Visibility</h4>
+                  <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">
+                    Hide specific fields for selected users on their forms. Configure it for each user independently, so
+                    sensitive or unnecessary fields stay out of view.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:10px;padding:16px;height:100%;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:32px;vertical-align:top;padding-right:12px;">
+                  <div
+                    style="width:22px;height:22px;border-radius:50%;background-color:#00A09D;color:#ffffff !important;display:inline-block;text-align:center;line-height:22px;font-size:12px !important;">
+                    <i class="fa fa-check"></i></div>
+                </td>
+                <td style="vertical-align:top;">
+                  <h4
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    Independent Per-User Configuration</h4>
+                  <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">
+                    Every user has their own settings for menus, submenus and fields. Changing one user's view never
+                    affects another, so each person gets the Odoo experience they need.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:10px;padding:16px;height:100%;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:32px;vertical-align:top;padding-right:12px;">
+                  <div
+                    style="width:22px;height:22px;border-radius:50%;background-color:#00A09D;color:#ffffff !important;display:inline-block;text-align:center;line-height:22px;font-size:12px !important;">
+                    <i class="fa fa-check"></i></div>
+                </td>
+                <td style="vertical-align:top;">
+                  <h4
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    Field Visibility Across Odoo Models</h4>
+                  <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">
+                    Apply field-level visibility to different Odoo models, not just one app. Different users can have
+                    different form-view experiences across the models you choose.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:10px;padding:16px;height:100%;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:32px;vertical-align:top;padding-right:12px;">
+                  <div
+                    style="width:22px;height:22px;border-radius:50%;background-color:#00A09D;color:#ffffff !important;display:inline-block;text-align:center;line-height:22px;font-size:12px !important;">
+                    <i class="fa fa-check"></i></div>
+                </td>
+                <td style="vertical-align:top;">
+                  <h4
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    No Changes to Security Groups</h4>
+                  <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">
+                    Customize what users see without modifying standard Odoo security groups. It works at the interface
+                    level, alongside Odoo's standard access rights, which manage model-level permissions.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:10px;padding:16px;height:100%;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:32px;vertical-align:top;padding-right:12px;">
+                  <div
+                    style="width:22px;height:22px;border-radius:50%;background-color:#00A09D;color:#ffffff !important;display:inline-block;text-align:center;line-height:22px;font-size:12px !important;">
+                    <i class="fa fa-check"></i></div>
+                </td>
+                <td style="vertical-align:top;">
+                  <h4
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    Role-Focused Navigation</h4>
+                  <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">
+                    Give new joiners, sales teams, finance staff and managers only the navigation they use daily. Fewer
+                    irrelevant options means less confusion and faster work in Odoo.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:30px;font-family:sans-serif;">
+  <div
+    style="background-color:#ffffff;border:1px solid #E9E7E4;border-radius:14px;padding:34px 28px;box-shadow:0 2px 10px rgba(0,0,0,0.04)">
+    <div class="oe_row oe_spaced" style="max-width:900px;margin:0 auto">
+      <table style="width:100%;border:none;border-collapse:collapse;table-layout:fixed;margin:0 0 18px;">
+        <tr>
+          <td style="width:50px;vertical-align:middle;padding:0;"><span
+              style="display:inline-block;vertical-align:middle;background-color:#F3E9F0;color:#714B67 !important;width:38px;height:38px;border-radius:10px;text-align:center;line-height:38px;margin-right:12px;font-size:20px !important;"><i
+                class="fa fa-desktop"></i></span></td>
+          <td style="vertical-align:middle;padding:0;">
+            <h2 style="color:#714B67 !important;font-weight:700 !important;font-size:24px !important;margin:0;">
+              User-Specific Menu, Submenu &amp; Field Visibility in Action</h2>
+          </td>
+        </tr>
+      </table>
+      <p
+        style="font-size:16px !important;color:#111827 !important;line-height:1.7 !important;margin-bottom:24px;text-align:left !important;">
+        A real look at User-Specific Menu, Submenu &amp; Field Visibility App running inside a live Odoo instance, from
+        choosing a user and selecting what to hide, through to the clean, role-focused screens that user sees after the
+        setup.</p>
+      <div style="display:block;margin-bottom:36px;">
+        <h3
+          style="margin:0 0 10px 0;font-size:16px !important;font-weight:700 !important;color:#714B67 !important;line-height:1.5 !important;">
+          1. Configuration on the Users Screen</h3>
+        <p
+          style="font-size:16px !important;color:#111827 !important;line-height:1.7 !important;margin-bottom:14px;text-align:left !important;">
+          Everything is managed from the user's own record. Open Settings &gt; Users &amp; Companies &gt; Users and
+          select a user, and a dedicated Application Visibility tab appears next to Access Rights, Preferences, Calendar
+          and Security. The Restrict Applications switch decides whether the application and menu restrictions are
+          applied, and the Field Restrictions table below it controls which fields are hidden. A note at the bottom
+          explains the current status: while restrictions are disabled, the user sees every application and menu allowed
+          by their access rights, and field restrictions are managed separately.</p>
+        <div style="position:relative;line-height:0;"><img src="user_app_visibility_01.webp"
+            alt="Application Visibility tab on the Odoo user form"
+            style="width:100%;max-width:100%;height:auto;border-radius:10px;border:1px solid #E9E7E4;display:block;" /><span
+            style="position:absolute;border:2px solid #ff7a00;border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.85);left:28.45%;top:31.20%;width:10.56%;height:5.48%"></span><span
+            style="position:absolute;border:2px solid #ff7a00;border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.85);left:2.05%;top:47.79%;width:12.61%;height:3.35%"></span><span
+            style="position:absolute;border:2px solid #ff7a00;border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.85);left:2.05%;top:56.32%;width:9.82%;height:2.74%"></span><span
+            style="position:absolute;border:2px solid #ff7a00;border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.85);left:2.05%;top:91.02%;width:87.54%;height:7.31%"></span><span
+            style="position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#ff7a00;color:#fff;font:700 10px/16px Arial,sans-serif;text-align:center;box-shadow:0 0 0 1px rgba(255,255,255,.9);left:41.94%;top:33.94%">1</span><span
+            style="position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#ff7a00;color:#fff;font:700 10px/16px Arial,sans-serif;text-align:center;box-shadow:0 0 0 1px rgba(255,255,255,.9);left:17.30%;top:49.47%">2</span><span
+            style="position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#ff7a00;color:#fff;font:700 10px/16px Arial,sans-serif;text-align:center;box-shadow:0 0 0 1px rgba(255,255,255,.9);left:14.37%;top:61.49%">3</span><span
+            style="position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#ff7a00;color:#fff;font:700 10px/16px Arial,sans-serif;text-align:center;box-shadow:0 0 0 1px rgba(255,255,255,.9);left:88.34%;top:86.45%">4</span>
+        </div>
+        <div style="margin-top:14px;">
+          <div style="margin-bottom:8px;font-size:14px !important;line-height:1.6 !important;color:#111827 !important;">
+            <span
+              style="display:inline-block;width:18px;height:18px;border-radius:50%;background:#ff7a00;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center;margin-right:10px;">1</span>The
+            Application Visibility tab on the user form</div>
+          <div style="margin-bottom:8px;font-size:14px !important;line-height:1.6 !important;color:#111827 !important;">
+            <span
+              style="display:inline-block;width:18px;height:18px;border-radius:50%;background:#ff7a00;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center;margin-right:10px;">2</span>The
+            Restrict Applications switch (turned off in this view)</div>
+          <div style="margin-bottom:8px;font-size:14px !important;line-height:1.6 !important;color:#111827 !important;">
+            <span
+              style="display:inline-block;width:18px;height:18px;border-radius:50%;background:#ff7a00;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center;margin-right:10px;">3</span>Field
+            Restrictions: the model and the fields to hide for this user</div>
+          <div style="margin-bottom:8px;font-size:14px !important;line-height:1.6 !important;color:#111827 !important;">
+            <span
+              style="display:inline-block;width:18px;height:18px;border-radius:50%;background:#ff7a00;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center;margin-right:10px;">4</span>Information
+            note explaining the current restriction status</div>
+        </div>
+      </div>
+      <div style="display:block;margin-bottom:36px;">
+        <h3
+          style="margin:0 0 10px 0;font-size:16px !important;font-weight:700 !important;color:#714B67 !important;line-height:1.5 !important;">
+          2. Selecting the Menus and Submenus to Hide</h3>
+        <p
+          style="font-size:16px !important;color:#111827 !important;line-height:1.7 !important;margin-bottom:14px;text-align:left !important;">
+          Turn on Restrict Applications and the menu controls become available. Under Applications to Hide, choose the
+          applications this user should not see from the list of installed apps (Invoicing is selected here). Under
+          Submenu Restrictions, Submenus to Hide lets you pick individual submenu items. Field Restrictions lets you add
+          a line for a model and the fields to hide, such as the Customer field on Sales Order.</p>
+        <div style="position:relative;line-height:0;"><img src="user_app_visibility_02.webp"
+            alt="Selecting applications, submenus and fields to hide for a user"
+            style="width:100%;max-width:100%;height:auto;border-radius:10px;border:1px solid #E9E7E4;display:block;" /><span
+            style="position:absolute;border:2px solid #ff7a00;border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.85);left:2.05%;top:47.79%;width:16.42%;height:8.37%"></span><span
+            style="position:absolute;border:2px solid #ff7a00;border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.85);left:18.26%;top:55.86%;width:10.48%;height:35.77%"></span><span
+            style="position:absolute;border:2px solid #ff7a00;border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.85);left:2.05%;top:66.36%;width:8.65%;height:3.35%"></span><span
+            style="position:absolute;border:2px solid #ff7a00;border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.85);left:44.28%;top:86.15%;width:10.12%;height:3.65%"></span><span
+            style="position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#ff7a00;color:#fff;font:700 10px/16px Arial,sans-serif;text-align:center;box-shadow:0 0 0 1px rgba(255,255,255,.9);left:20.23%;top:49.47%">1</span><span
+            style="position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#ff7a00;color:#fff;font:700 10px/16px Arial,sans-serif;text-align:center;box-shadow:0 0 0 1px rgba(255,255,255,.9);left:32.26%;top:59.06%">2</span><span
+            style="position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#ff7a00;color:#fff;font:700 10px/16px Arial,sans-serif;text-align:center;box-shadow:0 0 0 1px rgba(255,255,255,.9);left:13.34%;top:68.04%">3</span><span
+            style="position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#ff7a00;color:#fff;font:700 10px/16px Arial,sans-serif;text-align:center;box-shadow:0 0 0 1px rgba(255,255,255,.9);left:56.89%;top:87.98%">4</span>
+        </div>
+        <div style="margin-top:14px;">
+          <div style="margin-bottom:8px;font-size:14px !important;line-height:1.6 !important;color:#111827 !important;">
+            <span
+              style="display:inline-block;width:18px;height:18px;border-radius:50%;background:#ff7a00;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center;margin-right:10px;">1</span>Restrict
+            Applications turned on, with Invoicing added under Applications to Hide</div>
+          <div style="margin-bottom:8px;font-size:14px !important;line-height:1.6 !important;color:#111827 !important;">
+            <span
+              style="display:inline-block;width:18px;height:18px;border-radius:50%;background:#ff7a00;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center;margin-right:10px;">2</span>The
+            list of applications available to hide</div>
+          <div style="margin-bottom:8px;font-size:14px !important;line-height:1.6 !important;color:#111827 !important;">
+            <span
+              style="display:inline-block;width:18px;height:18px;border-radius:50%;background:#ff7a00;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center;margin-right:10px;">3</span>Submenu
+            Restrictions: Submenus to Hide</div>
+          <div style="margin-bottom:8px;font-size:14px !important;line-height:1.6 !important;color:#111827 !important;">
+            <span
+              style="display:inline-block;width:18px;height:18px;border-radius:50%;background:#ff7a00;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center;margin-right:10px;">4</span>Field
+            Restrictions: Customer (Sales Order) selected as the field to hide</div>
+        </div>
+      </div>
+      <div style="display:block;margin-bottom:36px;">
+        <h3
+          style="margin:0 0 10px 0;font-size:16px !important;font-weight:700 !important;color:#714B67 !important;line-height:1.5 !important;">
+          3. Field Hidden on the Form</h3>
+        <p
+          style="font-size:16px !important;color:#111827 !important;line-height:1.7 !important;margin-bottom:14px;text-align:left !important;">
+          With the field restriction in place, the Sales quotation form opens without the Customer field for this user.
+          The other fields, such as Expiration and Payment Terms, and the order lines are unaffected, so the form stays
+          focused on what the user needs.</p>
+        <div style="position:relative;line-height:0;"><img src="user_app_visibility_03.webp"
+            alt="Sales quotation form with the Customer field hidden"
+            style="width:100%;max-width:100%;height:auto;border-radius:10px;border:1px solid #E9E7E4;display:block;" /><span
+            style="position:absolute;border:2px dashed #ff7a00;border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.85);left:2.05%;top:30.44%;width:30.21%;height:10.96%"></span><span
+            style="position:absolute;border:2px solid #1b8a8f;border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.85);left:33.14%;top:31.05%;width:18.33%;height:9.74%"></span><span
+            style="position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#ff7a00;color:#fff;font:700 10px/16px Arial,sans-serif;text-align:center;box-shadow:0 0 0 1px rgba(255,255,255,.9);left:4.55%;top:35.92%">1</span><span
+            style="position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#1b8a8f;color:#fff;font:700 10px/16px Arial,sans-serif;text-align:center;box-shadow:0 0 0 1px rgba(255,255,255,.9);left:53.67%;top:35.92%">2</span>
+        </div>
+        <div style="margin-top:14px;">
+          <div style="margin-bottom:8px;font-size:14px !important;line-height:1.6 !important;color:#111827 !important;">
+            <span
+              style="display:inline-block;width:18px;height:18px;border-radius:50%;background:#ff7a00;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center;margin-right:10px;">1</span>The
+            Customer field is hidden for this user (the space where it would normally appear)</div>
+          <div style="margin-bottom:8px;font-size:14px !important;line-height:1.6 !important;color:#111827 !important;">
+            <span
+              style="display:inline-block;width:18px;height:18px;border-radius:50%;background:#ff7a00;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center;margin-right:10px;">2</span>Other
+            fields on the form remain visible</div>
+        </div>
+      </div>
+      <div style="display:block;margin-bottom:36px;">
+        <h3
+          style="margin:0 0 10px 0;font-size:16px !important;font-weight:700 !important;color:#714B67 !important;line-height:1.5 !important;">
+          4. Menus Hidden from the Home Screen</h3>
+        <p
+          style="font-size:16px !important;color:#111827 !important;line-height:1.7 !important;margin-bottom:14px;text-align:left !important;">
+          Once Invoicing is added under Applications to Hide, the user's Odoo home screen lists only the remaining
+          applications: Discuss, Sales, Dashboards, Apps and Settings. The hidden application no longer appears, giving
+          the user a cleaner, role-focused starting point.</p>
+        <div style="position:relative;line-height:0;"><img src="user_app_visibility_04.webp"
+            alt="Odoo home screen without the hidden Invoicing application"
+            style="width:100%;max-width:100%;height:auto;border-radius:10px;border:1px solid #E9E7E4;display:block;" /><span
+            style="position:absolute;border:2px solid #ff7a00;border-radius:4px;box-shadow:0 0 0 1px rgba(255,255,255,.85);left:24.19%;top:24.35%;width:42.52%;height:15.53%"></span><span
+            style="position:absolute;transform:translate(-50%,-50%);width:16px;height:16px;border-radius:50%;background:#ff7a00;color:#fff;font:700 10px/16px Arial,sans-serif;text-align:center;box-shadow:0 0 0 1px rgba(255,255,255,.9);left:69.06%;top:32.12%">1</span>
+        </div>
+        <div style="margin-top:14px;">
+          <div style="margin-bottom:8px;font-size:14px !important;line-height:1.6 !important;color:#111827 !important;">
+            <span
+              style="display:inline-block;width:18px;height:18px;border-radius:50%;background:#ff7a00;color:#fff;font-size:11px;font-weight:700;line-height:18px;text-align:center;margin-right:10px;">1</span>The
+            home screen shows only the permitted applications, and Invoicing is no longer listed</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:30px;font-family:sans-serif;">
+  <div style="width:100%;text-align:center">
+    <div class="oe_row oe_spaced" style="max-width:900px;margin:0 auto">
+      <h2 style="margin:0 0 22px 0;color:#714B67 !important;font-size:24px !important;font-weight:700 !important">Need
+        Any Help ?</h2>
+      <div class="row" style="margin-right:-10px;margin-left:-10px;margin-bottom:25px">
+        <div class="col-md-6" style="padding:10px;box-sizing:border-box"><a href="https://youtu.be/S5v8-6n4Xtw" target="_blank"
+            style="background-image:linear-gradient(160deg,#4B2E43 0%,#714B67 100%);border-radius:16px;padding:22px 24px;text-align:left;height:100%;display:block;text-decoration:none;">
+            <div
+              style="display:inline-block;color:#ffffff !important;font-size:16px !important;font-weight:700 !important;margin-bottom:16px">
+              <span style="font-size:18px !important;margin-right:8px"><i class="fa fa-play-circle"></i></span>Watch
+              Demo</div>
+            <div
+              style="background-color:rgba(255,255,255,0.12);border-radius:10px;padding:14px 18px;color:#ffffff !important;font-size:16px !important;">
+              https://youtu.be/S5v8-6n4Xtw</div>
+          </a></div>
+        <div class="col-md-6" style="padding:10px;box-sizing:border-box"><a href="https://ahex.co/contact" target="_blank" rel="noopener noreferrer"
+            style="background-image:linear-gradient(160deg,#4B2E43 0%,#714B67 100%);border-radius:16px;padding:22px 24px;text-align:left;height:100%;display:block;text-decoration:none;">
+            <div
+              style="display:inline-block;color:#ffffff !important;font-size:16px !important;font-weight:700 !important;margin-bottom:16px">
+              <span style="font-size:18px !important;margin-right:8px"><i class="fa fa-headphones"></i></span>Support |
+              Contact</div>
+            <div
+              style="background-color:rgba(255,255,255,0.12);border-radius:10px;padding:14px 18px;color:#ffffff !important;font-size:16px !important;">
+              https://ahex.co/contact</div>
+          </a></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:30px;font-family:sans-serif;">
+  <div
+    style="background-color:#ffffff;border:1px solid #E9E7E4;border-radius:14px;padding:34px 28px;box-shadow:0 2px 10px rgba(0,0,0,0.04)">
+    <div class="oe_row oe_spaced" style="max-width:900px;margin:0 auto">
+      <table style="width:100%;border:none;border-collapse:collapse;table-layout:fixed;margin:0 0 18px;">
+        <tr>
+          <td style="width:50px;vertical-align:middle;padding:0;"><span
+              style="display:inline-block;vertical-align:middle;background-color:#F3E9F0;color:#714B67 !important;width:38px;height:38px;border-radius:10px;text-align:center;line-height:38px;margin-right:12px;font-size:20px !important;"><i
+                class="fa fa-balance-scale"></i></span></td>
+          <td style="vertical-align:middle;padding:0;">
+            <h2 style="color:#714B67 !important;font-weight:700 !important;font-size:24px !important;margin:0;">Standard
+              Odoo Access Rights vs. User-Specific Visibility</h2>
+          </td>
+        </tr>
+      </table>
+      <p
+        style="font-size:16px !important;color:#111827 !important;line-height:1.7 !important;margin-bottom:18px;text-align:left !important;">
+        Standard Odoo access rights mainly manage model-level permissions. User-Specific Menu, Submenu &amp; Field
+        Visibility App adds more flexibility on top, letting you customize the Odoo interface for each user based on
+        that user's requirements.</p>
+      <table
+        style="width:100%;border-collapse:collapse;border:1px solid #E1D9E0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">
+        <thead>
+          <tr style="background-color:#714B67;">
+            <th
+              style="padding:12px 14px;color:#ffffff !important;font-size:13px !important;text-transform:uppercase;text-align:left; width:22%;">
+            </th>
+            <th
+              style="padding:12px 14px;color:#ffffff !important;font-size:13px !important;text-transform:uppercase;text-align:left;">
+              Standard Odoo access rights</th>
+            <th
+              style="padding:12px 14px;color:#ffffff !important;font-size:13px !important;text-transform:uppercase;text-align:left; background-color:#017E84;">
+              User-Specific Visibility</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid #E1D9E0;">
+            <td style="vertical-align:top;padding:14px;font-weight:700 !important;">Main focus</td>
+            <td style="vertical-align:top;padding:14px;">Model-level permissions</td>
+            <td style="vertical-align:top;padding:14px;background-color:#E3F5F4;">What each user sees in the interface:
+              menus, submenus and fields</td>
+          </tr>
+          <tr style="border-bottom:1px solid #E1D9E0;">
+            <td style="vertical-align:top;padding:14px;font-weight:700 !important;">Customization basis</td>
+            <td style="vertical-align:top;padding:14px;">Access rights set for permissions on models</td>
+            <td style="vertical-align:top;padding:14px;background-color:#E3F5F4;">Each individual user's own
+              requirements</td>
+          </tr>
+          <tr style="border-bottom:1px solid #E1D9E0;">
+            <td style="vertical-align:top;padding:14px;font-weight:700 !important;">Menus &amp; submenus</td>
+            <td style="vertical-align:top;padding:14px;">Not its primary purpose</td>
+            <td style="vertical-align:top;padding:14px;background-color:#E3F5F4;">Show or hide menus per user, and hide
+              submenu items while the parent menu stays accessible</td>
+          </tr>
+          <tr style="border-bottom:1px solid #E1D9E0;">
+            <td style="vertical-align:top;padding:14px;font-weight:700 !important;">Fields</td>
+            <td style="vertical-align:top;padding:14px;">Not its primary purpose</td>
+            <td style="vertical-align:top;padding:14px;background-color:#E3F5F4;">Hide specific fields for selected
+              users across different Odoo models</td>
+          </tr>
+          <tr style="border-bottom:1px solid #E1D9E0;">
+            <td style="vertical-align:top;padding:14px;font-weight:700 !important;">Security groups</td>
+            <td style="vertical-align:top;padding:14px;">Managed through Odoo's standard security groups</td>
+            <td style="vertical-align:top;padding:14px;background-color:#E3F5F4;">Menu visibility can be customized
+              without modifying standard Odoo security groups</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:30px;font-family:sans-serif;">
+  <div
+    style="background-color:#ffffff;border:1px solid #E9E7E4;border-radius:14px;padding:34px 28px;box-shadow:0 2px 10px rgba(0,0,0,0.04)">
+    <div class="oe_row oe_spaced" style="max-width:900px;margin:0 auto">
+      <table style="width:100%;border:none;border-collapse:collapse;table-layout:fixed;margin:0 0 18px;">
+        <tr>
+          <td style="width:50px;vertical-align:middle;padding:0;"><span
+              style="display:inline-block;vertical-align:middle;background-color:#F3E9F0;color:#714B67 !important;width:38px;height:38px;border-radius:10px;text-align:center;line-height:38px;margin-right:12px;font-size:20px !important;"><i
+                class="fa fa-eye"></i></span></td>
+          <td style="vertical-align:middle;padding:0;">
+            <h2 style="color:#714B67 !important;font-weight:700 !important;font-size:24px !important;margin:0;">One
+              Odoo, a Different View for Every User</h2>
+          </td>
+        </tr>
+      </table>
+      <p
+        style="font-size:16px !important;color:#111827 !important;line-height:1.7 !important;margin-bottom:18px;text-align:left !important;">
+        Everyone logs in to the same Odoo, but not everyone needs to see the same things. With user wise menu access and
+        field visibility by user, each person gets their own set of menus, submenus and fields, and one user's setup
+        never affects another's.</p>
+      <div class="row" style="margin:0 -8px;">
+        <div class="col-md-4" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:12px;overflow:hidden;height:100%;">
+            <div
+              style="background-image:linear-gradient(135deg,#523647,#714B67);color:#ffffff !important;padding:12px 14px;font-size:14px !important;font-weight:700 !important;">
+              User A</div>
+            <div style="padding:14px;">
+              <div style="margin-bottom:12px;">
+                <div
+                  style="font-size:11px !important;font-weight:700 !important;color:#714B67 !important;margin-bottom:6px;">
+                  Menus</div><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;background-color:#E3F5F4;color:#0f6f74 !important;border:1px solid #bfe1e3;">Menu
+                  1</span><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;background-color:#E3F5F4;color:#0f6f74 !important;border:1px solid #bfe1e3;">Menu
+                  2</span><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;background-color:#E3F5F4;color:#0f6f74 !important;border:1px solid #bfe1e3;">Menu
+                  3</span>
+              </div>
+              <div style="margin-bottom:12px;">
+                <div
+                  style="font-size:11px !important;font-weight:700 !important;color:#714B67 !important;margin-bottom:6px;">
+                  Submenus</div><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;background-color:#E3F5F4;color:#0f6f74 !important;border:1px solid #bfe1e3;">Submenu
+                  1</span><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;background-color:#E3F5F4;color:#0f6f74 !important;border:1px solid #bfe1e3;">Submenu
+                  2</span>
+              </div>
+              <div style="margin-bottom:12px;">
+                <div
+                  style="font-size:11px !important;font-weight:700 !important;color:#714B67 !important;margin-bottom:6px;">
+                  Fields</div><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;background-color:#E3F5F4;color:#0f6f74 !important;border:1px solid #bfe1e3;">Field
+                  1</span><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;background-color:#E3F5F4;color:#0f6f74 !important;border:1px solid #bfe1e3;">Field
+                  2</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:12px;overflow:hidden;height:100%;">
+            <div
+              style="background-image:linear-gradient(135deg,#523647,#714B67);color:#ffffff !important;padding:12px 14px;font-size:14px !important;font-weight:700 !important;">
+              User B</div>
+            <div style="padding:14px;">
+              <div style="margin-bottom:12px;">
+                <div
+                  style="font-size:11px !important;font-weight:700 !important;color:#714B67 !important;margin-bottom:6px;">
+                  Menus</div><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;background-color:#E3F5F4;color:#0f6f74 !important;border:1px solid #bfe1e3;">Menu
+                  1</span><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;color:#a9a5ad !important;border:1px dashed #cfcad2;text-decoration:line-through;">Menu
+                  2</span><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;background-color:#E3F5F4;color:#0f6f74 !important;border:1px solid #bfe1e3;">Menu
+                  3</span>
+              </div>
+              <div style="margin-bottom:12px;">
+                <div
+                  style="font-size:11px !important;font-weight:700 !important;color:#714B67 !important;margin-bottom:6px;">
+                  Submenus</div><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;color:#a9a5ad !important;border:1px dashed #cfcad2;text-decoration:line-through;">Submenu
+                  1</span><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;background-color:#E3F5F4;color:#0f6f74 !important;border:1px solid #bfe1e3;">Submenu
+                  2</span>
+              </div>
+              <div style="margin-bottom:12px;">
+                <div
+                  style="font-size:11px !important;font-weight:700 !important;color:#714B67 !important;margin-bottom:6px;">
+                  Fields</div><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;background-color:#E3F5F4;color:#0f6f74 !important;border:1px solid #bfe1e3;">Field
+                  1</span><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;color:#a9a5ad !important;border:1px dashed #cfcad2;text-decoration:line-through;">Field
+                  2</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:12px;overflow:hidden;height:100%;">
+            <div
+              style="background-image:linear-gradient(135deg,#523647,#714B67);color:#ffffff !important;padding:12px 14px;font-size:14px !important;font-weight:700 !important;">
+              User C</div>
+            <div style="padding:14px;">
+              <div style="margin-bottom:12px;">
+                <div
+                  style="font-size:11px !important;font-weight:700 !important;color:#714B67 !important;margin-bottom:6px;">
+                  Menus</div><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;color:#a9a5ad !important;border:1px dashed #cfcad2;text-decoration:line-through;">Menu
+                  1</span><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;color:#a9a5ad !important;border:1px dashed #cfcad2;text-decoration:line-through;">Menu
+                  2</span><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;background-color:#E3F5F4;color:#0f6f74 !important;border:1px solid #bfe1e3;">Menu
+                  3</span>
+              </div>
+              <div style="margin-bottom:12px;">
+                <div
+                  style="font-size:11px !important;font-weight:700 !important;color:#714B67 !important;margin-bottom:6px;">
+                  Submenus</div><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;color:#a9a5ad !important;border:1px dashed #cfcad2;text-decoration:line-through;">Submenu
+                  1</span><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;color:#a9a5ad !important;border:1px dashed #cfcad2;text-decoration:line-through;">Submenu
+                  2</span>
+              </div>
+              <div style="margin-bottom:12px;">
+                <div
+                  style="font-size:11px !important;font-weight:700 !important;color:#714B67 !important;margin-bottom:6px;">
+                  Fields</div><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;color:#a9a5ad !important;border:1px dashed #cfcad2;text-decoration:line-through;">Field
+                  1</span><span
+                  style="display:inline-block;padding:4px 10px;margin:0 6px 6px 0;border-radius:999px;font-size:12px !important;font-weight:600 !important;background-color:#E3F5F4;color:#0f6f74 !important;border:1px solid #bfe1e3;">Field
+                  2</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p style="margin:14px 0 0;font-size:13px !important;color:#6b6a72 !important;">Illustration of per-user visibility
+        with sample items. Struck-through items are hidden for that user.</p>
+    </div>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:30px;font-family:sans-serif;">
+  <div
+    style="background-color:#ffffff;border:1px solid #E9E7E4;border-radius:14px;padding:34px 28px;box-shadow:0 2px 10px rgba(0,0,0,0.04)">
+    <div class="oe_row oe_spaced" style="max-width:900px;margin:0 auto">
+      <table style="width:100%;border:none;border-collapse:collapse;table-layout:fixed;margin:0 0 18px;">
+        <tr>
+          <td style="width:50px;vertical-align:middle;padding:0;"><span
+              style="display:inline-block;vertical-align:middle;background-color:#F3E9F0;color:#714B67 !important;width:38px;height:38px;border-radius:10px;text-align:center;line-height:38px;margin-right:12px;font-size:20px !important;"><i
+                class="fa fa-bar-chart"></i></span></td>
+          <td style="vertical-align:middle;padding:0;">
+            <h2 style="color:#714B67 !important;font-weight:700 !important;font-size:24px !important;margin:0;">Who
+              Needs User-Specific Menu, Submenu &amp; Field Visibility in Odoo?</h2>
+          </td>
+        </tr>
+      </table>
+      <div class="row" style="margin:0 -8px;">
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F7F6F4;border:1px solid #E1D9E0;border-radius:10px;padding:16px;height:100%;box-sizing:border-box;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:40px;vertical-align:top;padding-right:12px;font-size:22px !important;color:#714B67;"><i
+                    class="fa fa-user-circle"></i></td>
+                <td style="vertical-align:top;">
+                  <h3
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    Odoo Administrators</h3>
+                  <p style="margin:0;font-size:15px !important;color:#714B67 !important;line-height:1.5 !important;">
+                    Want to decide, user by user, which menus, submenus and fields each person sees in Odoo.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F7F6F4;border:1px solid #E1D9E0;border-radius:10px;padding:16px;height:100%;box-sizing:border-box;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:40px;vertical-align:top;padding-right:12px;font-size:22px !important;color:#714B67;"><i
+                    class="fa fa-users"></i></td>
+                <td style="vertical-align:top;">
+                  <h3
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    Teams With Different Roles</h3>
+                  <p style="margin:0;font-size:15px !important;color:#714B67 !important;line-height:1.5 !important;">
+                    Where each role needs a different part of Odoo, and users shouldn't see menus that are irrelevant to
+                    what they do.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F7F6F4;border:1px solid #E1D9E0;border-radius:10px;padding:16px;height:100%;box-sizing:border-box;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:40px;vertical-align:top;padding-right:12px;font-size:22px !important;color:#714B67;"><i
+                    class="fa fa-compass"></i></td>
+                <td style="vertical-align:top;">
+                  <h3
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    Users Who Need Fewer Menus</h3>
+                  <p style="margin:0;font-size:15px !important;color:#714B67 !important;line-height:1.5 !important;">
+                    People who only work in a few areas of Odoo and benefit from a cleaner, role-focused navigation.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F7F6F4;border:1px solid #E1D9E0;border-radius:10px;padding:16px;height:100%;box-sizing:border-box;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:40px;vertical-align:top;padding-right:12px;font-size:22px !important;color:#714B67;"><i
+                    class="fa fa-sitemap"></i></td>
+                <td style="vertical-align:top;">
+                  <h3
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    Teams Needing Cleaner Navigation</h3>
+                  <p style="margin:0;font-size:15px !important;color:#714B67 !important;line-height:1.5 !important;">
+                    Companies that want to hide individual submenu items while keeping the parent menu accessible.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F7F6F4;border:1px solid #E1D9E0;border-radius:10px;padding:16px;height:100%;box-sizing:border-box;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:40px;vertical-align:top;padding-right:12px;font-size:22px !important;color:#714B67;"><i
+                    class="fa fa-lock"></i></td>
+                <td style="vertical-align:top;">
+                  <h3
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    Teams Managing Field Visibility</h3>
+                  <p style="margin:0;font-size:15px !important;color:#714B67 !important;line-height:1.5 !important;">
+                    Businesses that don't want every field shown to every user, and need to hide specific fields for
+                    selected users.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F7F6F4;border:1px solid #E1D9E0;border-radius:10px;padding:16px;height:100%;box-sizing:border-box;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:40px;vertical-align:top;padding-right:12px;font-size:22px !important;color:#714B67;"><i
+                    class="fa fa-shield"></i></td>
+                <td style="vertical-align:top;">
+                  <h3
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    Admins Keeping Security Groups Untouched</h3>
+                  <p style="margin:0;font-size:15px !important;color:#714B67 !important;line-height:1.5 !important;">
+                    Administrators who want to customize menu visibility without modifying standard Odoo security
+                    groups.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F7F6F4;border:1px solid #E1D9E0;border-radius:10px;padding:16px;height:100%;box-sizing:border-box;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:40px;vertical-align:top;padding-right:12px;font-size:22px !important;color:#714B67;"><i
+                    class="fa fa-cubes"></i></td>
+                <td style="vertical-align:top;">
+                  <h3
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    Companies Working Across Odoo Models</h3>
+                  <p style="margin:0;font-size:15px !important;color:#714B67 !important;line-height:1.5 !important;">
+                    Setups where fields need to be hidden across different Odoo models, each configured independently
+                    for individual users.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F7F6F4;border:1px solid #E1D9E0;border-radius:10px;padding:16px;height:100%;box-sizing:border-box;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:40px;vertical-align:top;padding-right:12px;font-size:22px !important;color:#714B67;"><i
+                    class="fa fa-file-text-o"></i></td>
+                <td style="vertical-align:top;">
+                  <h3
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    Teams Who Want Tailored Form Views</h3>
+                  <p style="margin:0;font-size:15px !important;color:#714B67 !important;line-height:1.5 !important;">
+                    Teams where different users should get different form-view experiences from the same Odoo screens.
+                  </p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F7F6F4;border:1px solid #E1D9E0;border-radius:10px;padding:16px;height:100%;box-sizing:border-box;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:40px;vertical-align:top;padding-right:12px;font-size:22px !important;color:#714B67;"><i
+                    class="fa fa-bullseye"></i></td>
+                <td style="vertical-align:top;">
+                  <h3
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    Businesses Needing User-Level Control</h3>
+                  <p style="margin:0;font-size:15px !important;color:#714B67 !important;line-height:1.5 !important;">
+                    Companies where individual users, not just whole groups, need their own menu, submenu and field
+                    visibility.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F7F6F4;border:1px solid #E1D9E0;border-radius:10px;padding:16px;height:100%;box-sizing:border-box;">
+            <table style="width:100%;border-collapse:collapse;">
+              <tr>
+                <td style="width:40px;vertical-align:top;padding-right:12px;font-size:22px !important;color:#714B67;"><i
+                    class="fa fa-key"></i></td>
+                <td style="vertical-align:top;">
+                  <h3
+                    style="margin:0 0 4px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">
+                    Companies Relying on Standard Access Rights</h3>
+                  <p style="margin:0;font-size:15px !important;color:#714B67 !important;line-height:1.5 !important;">
+                    Organizations whose access rights manage model-level permissions and who want extra flexibility to
+                    customize the interface for each user.</p>
+                </td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:30px;font-family:sans-serif;">
+  <div
+    style="background-color:#ffffff;border:1px solid #E9E7E4;border-radius:14px;padding:34px 28px;box-shadow:0 2px 10px rgba(0,0,0,0.04)">
+    <div class="oe_row oe_spaced" style="max-width:900px;margin:0 auto">
+      <table style="width:100%;border:none;border-collapse:collapse;table-layout:fixed;margin:0 0 18px;">
+        <tr>
+          <td style="width:50px;vertical-align:middle;padding:0;"><span
+              style="display:inline-block;vertical-align:middle;background-color:#F3E9F0;color:#714B67 !important;width:38px;height:38px;border-radius:10px;text-align:center;line-height:38px;margin-right:12px;font-size:20px !important;"><i
+                class="fa fa-cogs"></i></span></td>
+          <td style="vertical-align:middle;padding:0;">
+            <h2 style="color:#714B67 !important;font-weight:700 !important;font-size:24px !important;margin:0;">
+              Technical Specifications</h2>
+          </td>
+        </tr>
+      </table>
+      <div class="row" style="margin:0 -8px;">
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:10px;padding:14px;height:100%;box-sizing:border-box;">
+            <div
+              style="font-size:11px !important;letter-spacing:0.6px;text-transform:uppercase;color:#111827 !important;margin-bottom:6px;font-weight:700 !important;">
+              Odoo Version</div>
+            <div style="font-size:16px !important;font-weight:700 !important;color:#111827 !important;">19.0</div>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:10px;padding:14px;height:100%;box-sizing:border-box;">
+            <div
+              style="font-size:11px !important;letter-spacing:0.6px;text-transform:uppercase;color:#111827 !important;margin-bottom:6px;font-weight:700 !important;">
+              Category</div>
+            <div style="font-size:16px !important;font-weight:700 !important;color:#111827 !important;">Administration
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:10px;padding:14px;height:100%;box-sizing:border-box;">
+            <div
+              style="font-size:11px !important;letter-spacing:0.6px;text-transform:uppercase;color:#111827 !important;margin-bottom:6px;font-weight:700 !important;">
+              Technical Name</div>
+            <div
+              style="font-size:16px !important;font-weight:700 !important;color:#4B2E43 !important;font-family:monospace;overflow-wrap:anywhere;">
+              user_app_visibility</div>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:10px;padding:14px;height:100%;box-sizing:border-box;">
+            <div
+              style="font-size:11px !important;letter-spacing:0.6px;text-transform:uppercase;color:#111827 !important;margin-bottom:6px;font-weight:700 !important;">
+              License</div>
+            <div style="font-size:16px !important;font-weight:700 !important;color:#111827 !important;">OPL-1</div>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:10px;padding:14px;height:100%;box-sizing:border-box;">
+            <div
+              style="font-size:11px !important;letter-spacing:0.6px;text-transform:uppercase;color:#111827 !important;margin-bottom:6px;font-weight:700 !important;">
+              External Dependencies</div>
+            <div style="font-size:16px !important;font-weight:700 !important;color:#111827 !important;">None</div>
+          </div>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:10px;padding:14px;height:100%;box-sizing:border-box;">
+            <div
+              style="font-size:11px !important;letter-spacing:0.6px;text-transform:uppercase;color:#111827 !important;margin-bottom:6px;font-weight:700 !important;">
+              Author</div>
+            <div style="font-size:16px !important;font-weight:700 !important;color:#111827 !important;">Ahex
+              Technologies</div>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:12px;"><span
+          style="background-color:#E3F5F4;border:1px solid #A8DADC;color:#017E84 !important;border-radius:999px;padding:8px 16px;font-size:14px !important;font-weight:700 !important;display:inline-block;margin-right:8px;margin-bottom:6px;"><i
+            class="fa fa-check"></i> Odoo Enterprise</span><span
+          style="background-color:#E3F5F4;border:1px solid #A8DADC;color:#017E84 !important;border-radius:999px;padding:8px 16px;font-size:14px !important;font-weight:700 !important;display:inline-block;margin-right:8px;margin-bottom:6px;"><i
+            class="fa fa-check"></i> Odoo.sh &amp; On Premise</span></div>
+      <div style="margin-top:10px;">
+        <table style="width:100%;border:none;border-collapse:collapse;margin-bottom:12px;">
+          <tr>
+            <td style="width:4px;background-color:#017E84;padding:0;"></td>
+            <td
+              style="background-color:#E3F5F4;padding:18px 20px;font-size:16px !important;color:#111827 !important;line-height:1.7 !important;border-radius:0 8px 8px 0;">
+              <strong style="color:#017E84 !important;font-weight:700 !important">Module Dependencies</strong><br />base
+              &middot; web &middot; web_enterprise</td>
+          </tr>
+        </table>
+        <table style="width:100%;border:none;border-collapse:collapse;margin-bottom:0px;">
+          <tr>
+            <td style="width:4px;background-color:#714B67;padding:0;"></td>
+            <td
+              style="background-color:#F3E9F0;padding:18px 20px;font-size:16px !important;color:#111827 !important;line-height:1.7 !important;border-radius:0 8px 8px 0;">
+              <strong style="color:#4B2E43 !important;font-weight:700 !important">Availability</strong><br />Odoo 19.0
+              &middot; Enterprise &middot; Odoo.sh and On Premise</td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:30px;font-family:sans-serif;">
+  <div
+    style="background-color:#ffffff;border:1px solid #E9E7E4;border-radius:14px;padding:34px 28px;box-shadow:0 2px 10px rgba(0,0,0,0.04)">
+    <div class="oe_row oe_spaced" style="max-width:900px;margin:0 auto">
+      <table style="width:100%;border:none;border-collapse:collapse;table-layout:fixed;margin:0 0 18px;">
+        <tr>
+          <td style="width:50px;vertical-align:middle;padding:0;"><span
+              style="display:inline-block;vertical-align:middle;background-color:#F3E9F0;color:#714B67 !important;width:38px;height:38px;border-radius:10px;text-align:center;line-height:38px;margin-right:12px;font-size:20px !important;"><i
+                class="fa fa-rocket"></i></span></td>
+          <td style="vertical-align:middle;padding:0;">
+            <h2 style="color:#714B67 !important;font-weight:700 !important;font-size:24px !important;margin:0;">Quick
+              Setup Guide</h2>
+          </td>
+        </tr>
+      </table>
+      <div class="row" style="margin:0 -8px;">
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <h4 style="font-size:16px !important;font-weight:700 !important;color:#4B2E43 !important;margin:0 0 12px;">
+            Step 1 &mdash; Install the Module</h4>
+          <ol
+            style="margin:0;padding-left:20px;color:#111827 !important;font-size:16px !important;line-height:1.8 !important;">
+            <li>Copy the module folder to your custom addons directory</li>
+            <li>Go to <strong>Settings</strong> &rarr; activate <strong>Developer Mode</strong></li>
+            <li>Go to <strong>Apps</strong> &rarr; <strong>Update Apps List</strong></li>
+            <li>Search <em>&quot;User App Visibility&quot;</em> &rarr; click <strong>Install</strong></li>
+          </ol>
+        </div>
+        <div class="col-md-6" style="padding:8px;box-sizing:border-box;">
+          <h4 style="font-size:16px !important;font-weight:700 !important;color:#4B2E43 !important;margin:0 0 12px;">
+            Step 2 &mdash; Start Using the Module</h4>
+          <ol
+            style="margin:0;padding-left:20px;color:#111827 !important;font-size:16px !important;line-height:1.8 !important;">
+            <li>Go to <strong>Settings</strong> &rarr; <strong>Users &amp; Companies</strong> &rarr;
+              <strong>Users</strong> and open a user</li>
+            <li>Open the <strong>Application Visibility</strong> tab and turn on <strong>Restrict Applications</strong>
+            </li>
+            <li>Choose the applications, submenus and fields to hide, then save</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:30px;font-family:sans-serif;">
+  <div
+    style="background-color:#ffffff;border:1px solid #E9E7E4;border-radius:14px;padding:34px 28px;box-shadow:0 2px 10px rgba(0,0,0,0.04)">
+    <div class="oe_row oe_spaced" style="max-width:900px;margin:0 auto">
+      <table style="width:100%;border:none;border-collapse:collapse;table-layout:fixed;margin:0 0 18px;">
+        <tr>
+          <td style="width:50px;vertical-align:middle;padding:0;"><span
+              style="display:inline-block;vertical-align:middle;background-color:#F3E9F0;color:#714B67 !important;width:38px;height:38px;border-radius:10px;text-align:center;line-height:38px;margin-right:12px;font-size:20px !important;"><i
+                class="fa fa-question-circle"></i></span></td>
+          <td style="vertical-align:middle;padding:0;">
+            <h2 style="color:#714B67 !important;font-weight:700 !important;font-size:24px !important;margin:0;">
+              Frequently Asked Questions</h2>
+          </td>
+        </tr>
+      </table>
+      <div
+        style="background-color:#F2F1EF;border-radius:10px;padding:20px;margin-bottom:12px;border:1px solid #E9E7E4;">
+        <h4 style="margin:0 0 8px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">Why
+          should I buy this app? Odoo already has access rights and security groups.</h4>
+        <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">Odoo's
+          standard access rights are great at managing model-level permissions. User-Specific Menu, Submenu &amp; Field
+          Visibility App adds more flexibility on top: you can decide, user by user, which menus, submenus and fields
+          each person sees, so everyone gets an Odoo interface that fits their role.</p>
+      </div>
+      <div
+        style="background-color:#F2F1EF;border-radius:10px;padding:20px;margin-bottom:12px;border:1px solid #E9E7E4;">
+        <h4 style="margin:0 0 8px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">I've
+          purchased the app, can you help me set it up?</h4>
+        <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">Sure, drop us
+          an email at support.odoo@ahex.co.in and we'll help you with installation and setup.</p>
+      </div>
+      <div
+        style="background-color:#F2F1EF;border-radius:10px;padding:20px;margin-bottom:12px;border:1px solid #E9E7E4;">
+        <h4 style="margin:0 0 8px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">Can
+          your app ensure data security, privacy and compliance?</h4>
+        <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">Indeed, our
+          app ensures data security and regulatory compliance. We do not collect any data from your system.</p>
+      </div>
+      <div
+        style="background-color:#F2F1EF;border-radius:10px;padding:20px;margin-bottom:12px;border:1px solid #E9E7E4;">
+        <h4 style="margin:0 0 8px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">Need
+          some customization in this app, is it possible?</h4>
+        <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">If you need
+          additional fields or workflow changes that aren't already part of the module, you're welcome to customize it
+          yourself. We can also help &mdash; just drop us an email at support.odoo@ahex.co.in with your requirements.
+        </p>
+      </div>
+      <div
+        style="background-color:#F2F1EF;border-radius:10px;padding:20px;margin-bottom:12px;border:1px solid #E9E7E4;">
+        <h4 style="margin:0 0 8px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">What
+          is the support policy for this module?</h4>
+        <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">If any bug or
+          issue arises in the listed features of User-Specific Menu, Submenu &amp; Field Visibility App, we're committed
+          to resolving it. Send us the issue details and screenshots at support.odoo@ahex.co.in, and we'll get it fixed.
+        </p>
+      </div>
+      <div
+        style="background-color:#F2F1EF;border-radius:10px;padding:20px;margin-bottom:12px;border:1px solid #E9E7E4;">
+        <h4 style="margin:0 0 8px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">I have
+          more questions about this app, how do I contact you?</h4>
+        <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">Just drop us
+          an email at support.odoo@ahex.co.in with your questions, and we'll get back to you as soon as possible.</p>
+      </div>
+      <div
+        style="background-color:#F2F1EF;border-radius:10px;padding:20px;margin-bottom:12px;border:1px solid #E9E7E4;">
+        <h4 style="margin:0 0 8px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">Can I
+          hide a submenu but keep its parent menu visible?</h4>
+        <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">Yes. You can
+          hide specific submenu items while the parent menu stays accessible, and set different submenu visibility for
+          different users, which gives you fine control over navigation.</p>
+      </div>
+      <div
+        style="background-color:#F2F1EF;border-radius:10px;padding:20px;margin-bottom:12px;border:1px solid #E9E7E4;">
+        <h4 style="margin:0 0 8px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">Do I
+          need to change my security groups to use it?</h4>
+        <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">No. Menu
+          visibility can be customized without modifying standard Odoo security groups, so your existing group setup can
+          stay as it is.</p>
+      </div>
+      <div
+        style="background-color:#F2F1EF;border-radius:10px;padding:20px;margin-bottom:12px;border:1px solid #E9E7E4;">
+        <h4 style="margin:0 0 8px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">Does
+          hiding a menu or field change my users' access rights?</h4>
+        <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">The plug-in
+          customizes what each user sees in the Odoo interface. Standard Odoo access rights, which primarily manage
+          model-level permissions, remain the place to control what users are permitted to do.</p>
+      </div>
+      <div
+        style="background-color:#F2F1EF;border-radius:10px;padding:20px;margin-bottom:12px;border:1px solid #E9E7E4;">
+        <h4 style="margin:0 0 8px;font-size:16px !important;font-weight:700 !important;color:#111827 !important;">Can
+          different users have different form views in Odoo?</h4>
+        <p style="margin:0;font-size:15px !important;color:#111827 !important;line-height:1.6 !important;">Yes. Because
+          menus, submenus and fields are configured independently for each user, different users can have different
+          navigation and different form-view experiences, even on the same Odoo screens.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:30px;font-family:sans-serif;">
+  <div
+    style="background-color:#ffffff;border:1px solid #E9E7E4;border-radius:14px;padding:34px 28px;box-shadow:0 2px 10px rgba(0,0,0,0.04)">
+    <div class="oe_row oe_spaced" style="max-width:900px;margin:0 auto">
+      <table style="width:100%;border:none;border-collapse:collapse;table-layout:fixed;margin:0 0 18px;">
+        <tr>
+          <td style="width:50px;vertical-align:middle;padding:0;"><span
+              style="display:inline-block;vertical-align:middle;background-color:#F3E9F0;color:#714B67 !important;width:38px;height:38px;border-radius:10px;text-align:center;line-height:38px;margin-right:12px;font-size:20px !important;"><i
+                class="fa fa-life-ring"></i></span></td>
+          <td style="vertical-align:middle;padding:0;">
+            <h2 style="color:#714B67 !important;font-weight:700 !important;font-size:24px !important;margin:0;">Support
+              &amp; Documentation</h2>
+          </td>
+        </tr>
+      </table>
+      <p
+        style="font-size:16px !important;color:#111827 !important;line-height:1.7 !important;margin-bottom:24px;text-align:left !important;">
+        Committed to ensuring you get the most out of User-Specific Menu, Submenu &amp; Field Visibility App. For
+        purchase support, installation assistance, or customisation enquiries, contact us through the channel where you
+        purchased this module.</p>
+      <div class="row" style="margin:0 -8px;">
+        <div class="col-md-4" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:8px;padding:20px;text-align:center !important;height:100%">
+            <div style="font-size:32px !important;margin-bottom:10px"><i class="fa fa-ticket" style="color:#4B2E43"></i>
+            </div>
+            <h4 style="font-weight:700 !important;font-size:16px !important;margin:0 0 10px;color:#4B2E43 !important">
+              Purchase Support</h4><a href="#" target="_blank"
+              style="display:inline-block;padding:8px 16px;background-color:#017E84;color:#fff !important;text-decoration:none !important;border-radius:5px;font-size:15px !important;font-weight:600 !important">Open
+              Support Ticket &rarr;</a>
+          </div>
+        </div>
+        <div class="col-md-4" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:8px;padding:20px;text-align:center !important;height:100%">
+            <div style="font-size:32px !important;margin-bottom:10px"><i class="fa fa-envelope"
+                style="color:#4B2E43"></i></div>
+            <h4 style="font-weight:700 !important;font-size:16px !important;margin:0 0 10px;color:#4B2E43 !important">
+              Contact Ahex</h4><a href="https://ahex.co/contact" target="_blank"
+              style="display:inline-block;padding:8px 16px;background-color:#4B2E43;color:#fff !important;text-decoration:none !important;border-radius:5px;font-size:15px !important;font-weight:600 !important">ahex.co/contact</a>
+          </div>
+        </div>
+        <div class="col-md-4" style="padding:8px;box-sizing:border-box;">
+          <div
+            style="background-color:#F2F1EF;border:1px solid #E9E7E4;border-radius:8px;padding:20px;text-align:center !important;height:100%">
+            <div style="font-size:32px !important;margin-bottom:10px"><i class="fa fa-play-circle"
+                style="color:#4B2E43"></i></div>
+            <h4 style="font-weight:700 !important;font-size:16px !important;margin:0 0 10px;color:#4B2E43 !important">
+              Watch Demo</h4><a href="https://youtu.be/S5v8-6n4Xtw" target="_blank"
+              style="display:inline-block;padding:8px 16px;background-color:#e7b463;color:#fff !important;text-decoration:none !important;border-radius:5px;font-size:15px !important;font-weight:600 !important">Watch
+              it here &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:30px;font-family:sans-serif;">
+  <div
+    style="background-color:#ffffff;border:1px solid #E9E7E4;border-radius:14px;padding:34px 28px;box-shadow:0 2px 10px rgba(0,0,0,0.04)">
+    <div class="oe_row oe_spaced" style="max-width:900px;margin:0 auto">
+      <table style="width:100%;border:none;border-collapse:collapse;table-layout:fixed;margin:0 0 18px;">
+        <tr>
+          <td style="width:50px;vertical-align:middle;padding:0;"><span
+              style="display:inline-block;vertical-align:middle;background-color:#F3E9F0;color:#714B67 !important;width:38px;height:38px;border-radius:10px;text-align:center;line-height:38px;margin-right:12px;font-size:20px !important;"><i
+                class="fa fa-link"></i></span></td>
+          <td style="vertical-align:middle;padding:0;">
+            <h2 style="color:#714B67 !important;font-weight:700 !important;font-size:24px !important;margin:0;">Other
+              Modules by Ahex Technologies</h2>
+          </td>
+        </tr>
+      </table>
+      <div class="row" style="margin-right:0;margin-left:0;margin-bottom:30px;">
+        <div class="col-md-4" style="padding:10px;box-sizing:border-box;">
+          <div style="background-color:#2b1f3d;background-image:linear-gradient(160deg,#2b1f3d 0%,#4a3060 42%,#1c5a63 78%,#123842 100%);border:1px solid #4a2b45;border-radius:16px;padding:22px;text-align:center;height:100%;display:block;box-shadow:0 15px 35px -5px rgba(0,0,0,0.15);box-sizing:border-box !important;">
+            <div style="width:100%;padding:15px;background-color:#f0f0f5;background-image:linear-gradient(135deg,#ffffff 0%,#f0f0f5 100%);border-radius:12px;margin-bottom:22px;display:block;text-align:center;border:1px solid rgba(255,255,255,0.1);box-sizing:border-box;">
+              <img src="crm_stages_multicompany.gif" style="width:100%;max-width:100%;height:auto;display:block;margin:0 auto;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,0.08)" alt="Multi-Company CRM Stage Manager" />
+            </div>
+            <h4 style="margin:0 0 18px;color:#ffffff !important;font-size:16px !important;line-height:1.6 !important;font-weight:700 !important;min-height:45px;">Multi-Company CRM Stage Manager</h4>
+            <div style="margin-top:15px;display:block;"><a href="https://apps.odoo.com/apps/modules/crm_stages_multicompany" target="_blank" style="background-color:#f0b94e;color:#2b1f3d !important;padding:10px 22px;border-radius:30px;font-size:13px !important;font-weight:800 !important;text-decoration:none;display:inline-block;border:2px solid #f0b94e;text-transform:uppercase;letter-spacing:0.05em;box-shadow:0 4px 10px rgba(240,185,78,0.3);box-sizing:border-box !important;">Explore App <i class="fa fa-arrow-right" style="margin-left:6px;font-size:11px"></i></a></div>
+          </div>
+        </div>
+        <div class="col-md-4" style="padding:10px;box-sizing:border-box;">
+          <div style="background-color:#2b1f3d;background-image:linear-gradient(160deg,#2b1f3d 0%,#4a3060 42%,#1c5a63 78%,#123842 100%);border:1px solid #4a2b45;border-radius:16px;padding:22px;text-align:center;height:100%;display:block;box-shadow:0 15px 35px -5px rgba(0,0,0,0.15);box-sizing:border-box !important;">
+            <div style="width:100%;padding:15px;background-color:#f0f0f5;background-image:linear-gradient(135deg,#ffffff 0%,#f0f0f5 100%);border-radius:12px;margin-bottom:22px;display:block;text-align:center;border:1px solid rgba(255,255,255,0.1);box-sizing:border-box;">
+              <img src="max-order-quantity-odoo_icon.png" style="width:100%;max-width:100%;height:auto;display:block;margin:0 auto;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,0.08)" alt="Maximum Order Quantity" />
+            </div>
+            <h4 style="margin:0 0 18px;color:#ffffff !important;font-size:16px !important;line-height:1.6 !important;font-weight:700 !important;min-height:45px;">Maximum Order Quantity</h4>
+            <div style="margin-top:15px;display:block;"><a href="https://apps.odoo.com/apps/modules/max-order-quantity-odoo" target="_blank" style="background-color:#f0b94e;color:#2b1f3d !important;padding:10px 22px;border-radius:30px;font-size:13px !important;font-weight:800 !important;text-decoration:none;display:inline-block;border:2px solid #f0b94e;text-transform:uppercase;letter-spacing:0.05em;box-shadow:0 4px 10px rgba(240,185,78,0.3);box-sizing:border-box !important;">Explore App <i class="fa fa-arrow-right" style="margin-left:6px;font-size:11px"></i></a></div>
+          </div>
+        </div>
+        <div class="col-md-4" style="padding:10px;box-sizing:border-box;">
+          <div style="background-color:#2b1f3d;background-image:linear-gradient(160deg,#2b1f3d 0%,#4a3060 42%,#1c5a63 78%,#123842 100%);border:1px solid #4a2b45;border-radius:16px;padding:22px;text-align:center;height:100%;display:block;box-shadow:0 15px 35px -5px rgba(0,0,0,0.15);box-sizing:border-box !important;">
+            <div style="width:100%;padding:15px;background-color:#f0f0f5;background-image:linear-gradient(135deg,#ffffff 0%,#f0f0f5 100%);border-radius:12px;margin-bottom:22px;display:block;text-align:center;border:1px solid rgba(255,255,255,0.1);box-sizing:border-box;">
+              <img src="mrp_custom_bom_generator_banner.gif" style="width:100%;max-width:100%;height:auto;display:block;margin:0 auto;border-radius:8px;box-shadow:0 4px 10px rgba(0,0,0,0.08)" alt="Dynamic BOM Generator" />
+            </div>
+            <h4 style="margin:0 0 18px;color:#ffffff !important;font-size:16px !important;line-height:1.6 !important;font-weight:700 !important;min-height:45px;">Dynamic BOM from Sales Order</h4>
+            <div style="margin-top:15px;display:block;"><a href="https://apps.odoo.com/apps/modules/mrp_custom_bom_generator" target="_blank" style="background-color:#f0b94e;color:#2b1f3d !important;padding:10px 22px;border-radius:30px;font-size:13px !important;font-weight:800 !important;text-decoration:none;display:inline-block;border:2px solid #f0b94e;text-transform:uppercase;letter-spacing:0.05em;box-shadow:0 4px 10px rgba(240,185,78,0.3);box-sizing:border-box !important;">Explore App <i class="fa fa-arrow-right" style="margin-left:6px;font-size:11px"></i></a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="oe_container" style="margin-bottom:40px;font-family:sans-serif;">
+  <div class="oe_row oe_spaced"
+    style="max-width:900px;margin:0 auto;text-align:center !important;border-top:1px solid #e9e7e4;padding-top:40px">
+    <img alt="Ahex Technologies Logo" src="ahex_logo.webp"
+      style="width:100% !important;max-width:180px;height:auto;margin:0 auto 20px;display:block" />
+    <h2
+      style="color:#111827 !important;font-weight:700 !important;font-size:24px !important;margin-bottom:15px !important">
+      Ahex Technologies</h2>
+    <p
+      style="font-size:16px !important;color:#111827 !important;line-height:1.6 !important;max-width:850px;margin:0 auto 30px auto !important">
+      Building smarter Odoo experiences for growing businesses. We deliver production-ready modules, custom
+      integrations, and ERP workflows, engineered for scale.</p>
+    <div style="text-align:center !important;margin-bottom:30px !important"><a href="mailto:support.odoo@ahex.co.in"
+        style="display:inline-block !important;margin-right:15px !important;padding:10px 25px !important;border:2px solid #00a09d !important;border-radius:25px !important;color:#00a09d !important;font-weight:600 !important;font-size:13px !important;text-decoration:none !important;">Email
+        Us</a><a href="https://ahex.co" target="_blank"
+        style="display:inline-block !important;padding:10px 25px !important;border:2px solid #111827 !important;border-radius:25px !important;color:#111827 !important;font-weight:600 !important;font-size:13px !important;text-decoration:none !important;">Visit
+        www.ahex.co</a></div>
+    <p style="font-size:12px !important;color:#9ca3af !important;margin:0 !important">&copy; Ahex Technologies - Odoo
+      Apps &amp; Solutions</p>
+  </div>
+</section>

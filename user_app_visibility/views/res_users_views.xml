@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="view_users_form_app_visibility" model="ir.ui.view">
+        <field name="name">res.users.form.app.visibility</field>
+        <field name="model">res.users</field>
+        <field name="inherit_id" ref="base.view_users_form"/>
+        <field name="arch" type="xml">
+
+            <xpath expr="//notebook" position="inside">
+                <page string="Application Visibility" name="visible_applications"
+                      groups="base.group_system">
+
+                    <group>
+                        <group string="Application Restriction Settings">
+                            <field name="restrict_applications"
+                                   widget="boolean_toggle"
+                                   string="Restrict Applications"/>
+                        </group>
+                    </group>
+
+                    <!-- Shown only when restriction is ON -->
+                    <group invisible="not restrict_applications">
+                        <field name="hidden_app_ids"
+                               widget="many2many_tags"
+                               string="Applications to Hide"
+                               domain="[('parent_id', '=', False)]"
+                               options="{'no_create': True, 'no_open': True}"
+                               colspan="2"/>
+                    </group>
+
+                    <group string="Submenu Restrictions" invisible="not restrict_applications">
+                        <field name="hidden_submenu_ids"
+                               widget="many2many_tags"
+                               string="Submenus to Hide"
+                               domain="[('parent_id', '!=', False)]"
+                               options="{'no_create': True, 'no_open': True}"
+                               colspan="2"/>
+                    </group>
+
+                    <group string="Field Restrictions" col="4">
+                        <field name="hidden_field_rule_ids" nolabel="1" colspan="4">
+                            <list editable="bottom">
+                                <field name="model_id" width="35%"
+                                       options="{'no_create': True, 'no_open': True}"/>
+                                <field name="field_ids" widget="many2many_tags"
+                                       domain="[('model_id', '=', model_id)]"
+                                       width="65%"
+                                       options="{'no_create': True, 'no_open': True}"/>
+                            </list>
+                        </field>
+                    </group>
+
+                    <!-- Info banner when restriction is OFF -->
+                    <group invisible="restrict_applications">
+                        <div class="alert alert-info" role="alert" colspan="2">
+                            <i class="fa fa-info-circle me-1" title="Info"/>
+                            Application and menu restrictions are currently
+                            <strong>disabled</strong>. The user can see all
+                            applications and menus allowed by their access rights.
+                            Enable <strong>Restrict Applications</strong> to
+                            apply the selected application and submenu restrictions. Field restrictions
+                            are managed separately below.
+                        </div>
+                    </group>
+
+                    <!-- Info banner when restriction is ON but no apps selected -->
+                    <group invisible="not restrict_applications or hidden_app_ids or hidden_submenu_ids">
+                        <div class="alert alert-warning" role="alert" colspan="2">
+                            <i class="fa fa-exclamation-triangle me-1" title="Warning"/>
+                            No applications or submenus are selected to hide.
+                            The user will see all menus allowed by their access rights.
+                        </div>
+                    </group>
+
+                </page>
+            </xpath>
+
+        </field>
+    </record>
+
+</odoo>

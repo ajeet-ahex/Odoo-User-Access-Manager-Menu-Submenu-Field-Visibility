@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <!--
+        No template overrides needed for Odoo 19:
+        The HomeMenu patch on the JS side filters `this.apps` before the
+        existing template iterates over it, so no XML changes are required.
+
+        This file is kept as a placeholder and for potential future
+        template-level customizations (e.g. adding a visual badge when
+        restrictions are active).
+    -->
+</templates>
